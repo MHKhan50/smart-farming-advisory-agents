@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Smart farming advisory: leaf-disease advice with abstention on PlantDoc"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Hussain
+    given-names: Muzammal
+    orcid: "https://orcid.org/0009-0001-2570-5686"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/MHKhan50/smart-farming-advisory-agents"

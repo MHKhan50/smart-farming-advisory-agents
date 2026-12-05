@@ -1,0 +1,8 @@
+[project]
+name = "farmadvice"
+version = "0.1.0"
+description = "Field leaf-disease advice on PlantDoc that knows when to refer to an agronomist"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scikit-learn", "scikit-image", "pillow"]
+license = {text = "MIT"}
+authors = [{name = "Muzammal Hussain"}]

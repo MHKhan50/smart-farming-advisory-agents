@@ -1,0 +1,16 @@
+test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg
+test/Cherry leaf/ed12ff77ce021883de241830dee55e2e53d2c93231699_1260x1260.jpg
+test/Corn Gray leaf spot/IMG_42231.jpg
+test/Corn leaf blight/2015070295153021.jpg
+test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg
+test/Potato leaf early blight/backus-056-potato-blight.jpg
+test/Potato leaf early blight/earlyblightpotato.jpg
+test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg
+test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg
+test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg
+test/Raspberry leaf/three-raspberry-green-leaves-isolated-white-background-62022932.jpg
+test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg
+test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg
+test/Tomato leaf bacterial spot/tomato_V8.jpg
+test/Tomato leaf late blight/18c.jpg
+test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg

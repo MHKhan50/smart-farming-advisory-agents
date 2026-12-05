@@ -1,0 +1,68 @@
+{
+ "split": {
+  "train": 2342,
+  "test_clean": 220,
+  "test_removed": 16,
+  "removed_with_label_conflict": 11,
+  "max_hash_distance": 4,
+  "classes": 28
+ },
+ "majority_class_acc": 0.045454545454545456,
+ "cpu_baseline": {
+  "model": "HSV+HOG logistic regression (C=0.003)",
+  "n_test": 220,
+  "acc_ci": [
+   0.15,
+   0.2590909090909091
+  ],
+  "selective": {
+   "100%": {
+    "n": 220,
+    "disease_acc": 0.2,
+    "crop_acc": 0.38181818181818183,
+    "health_acc": 0.8045454545454546,
+    "missed_disease": 0.05263157894736842
+   },
+   "80%": {
+    "n": 176,
+    "disease_acc": 0.2215909090909091,
+    "crop_acc": 0.4090909090909091,
+    "health_acc": 0.8181818181818182,
+    "missed_disease": 0.06666666666666667
+   },
+   "60%": {
+    "n": 132,
+    "disease_acc": 0.25757575757575757,
+    "crop_acc": 0.42424242424242425,
+    "health_acc": 0.8484848484848485,
+    "missed_disease": 0.014285714285714285
+   },
+   "40%": {
+    "n": 88,
+    "disease_acc": 0.3181818181818182,
+    "crop_acc": 0.45454545454545453,
+    "health_acc": 0.875,
+    "missed_disease": 0.023255813953488372
+   },
+   "aurc": 0.6798718552394887
+  },
+  "policies": {
+   "70%": {
+    "threshold": 0.6019608378410339,
+    "coverage": 0.05,
+    "acc_answered": 0.6363636363636364
+   },
+   "80%": {
+    "threshold": 0.7482618689537048,
+    "coverage": 0.022727272727272728,
+    "acc_answered": 0.8
+   },
+   "90%": {
+    "threshold": 1.0,
+    "coverage": 0.0,
+    "acc_answered": NaN
+   }
+  },
+  "cv_acc": 0.23484201537147736
+ }
+}
