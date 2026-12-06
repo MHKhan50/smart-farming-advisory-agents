@@ -45,14 +45,42 @@ References: majority class 0.045; the largest crop (tomato) 0.291; always answer
 **What the numbers say**
 1. **Hand-made features cannot name a disease in the field** (20% on 28 classes), but they do separate healthy from
    diseased leaves (0.805 against 0.605 for "always diseased"), mostly from colour.
-2. **Confidence helps but does not rescue a weak model.** The 40% most confident answers are better (0.318), but no
+2. **Confidence helps but does not rescue a weak model** (CPU baseline). The 40% most confident answers are better (0.318), but no
    threshold set on training data reaches 80% accuracy with useful coverage: the 80% target answers 2.3% of photos.
    A system like this should refer almost every photo, and say so.
 3. **The leak matters more than it looks.** Eleven test photos carry the opposite label to their identical training
    copy, so any model that memorises them is marked wrong on a mislabelled test item, and any model scored on the
    official split is scored partly on noise.
 
-The GPU model's results will be added here, with the same table, when the Kaggle run is finished.
+## Results: GPU model
+EfficientNet-B0 (ImageNet-pretrained), fine-tuned three times (seeds 0-2), probabilities averaged; same 220 clean test
+photos. Single seeds: 0.65, 0.70, 0.70. Output: `results/kaggle-2026-12-06-gpu/summary_gpu.json`.
+
+| Answered | Exact disease | Crop | Healthy vs diseased | Missed disease |
+|---|---|---|---|---|
+| 100% | 0.714 [0.655, 0.768] | 0.868 | 0.932 | 2.3% |
+| 80% | 0.795 | 0.915 | 0.983 | 0.9% |
+| 60% | 0.886 | 0.962 | 0.992 | 1.3% |
+| 40% | 0.898 | 0.966 | 1.000 | 0.0% |
+
+Thresholds set on held-out training photos and applied once to the test set:
+
+| Target accuracy | Share of photos answered | Accuracy on answered photos |
+|---|---|---|
+| 70% | 99.5% | 0.717 |
+| 80% | 74.5% | 0.841 |
+| 90% | 52.7% | 0.897 |
+
+**What the GPU model shows**
+1. **Pretraining changes everything.** Exact-disease accuracy rises from 0.20 (hand-made features) to 0.71 on field
+   photos with 28 classes, and healthy-versus-diseased from 0.81 to 0.93.
+2. **Abstention now works as intended.** A threshold set for 90% accuracy on training data gives 0.897 on the test set
+   while still answering half of the photos; set for 80%, it answers three photos in four at 0.84. The other photos go
+   to an agronomist.
+3. **The costly error is rare.** Only 2.3% of diseased leaves are called healthy when every photo is answered, and none
+   among the 40% the model is most sure about.
+4. **Crop is easy, disease is hard.** The model knows the crop in 87% of photos; most remaining errors are between
+   diseases of the same crop (for example, different leaf spots on tomato), which is also where people disagree.
 
 ## Run
 ```bash
