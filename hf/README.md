@@ -12,19 +12,23 @@ the photo to an agronomist.
 
 **Code, the leak audit and full results:** https://github.com/MHKhan50/smart-farming-advisory-agents
 
-## Results on the 220 clean PlantDoc test photos
+## Results on the 220 clean PlantDoc test photos (these weights)
 16 official test photos are copies of training photos (11 with a different label) and were removed first.
 
-| | Exact disease | Crop | Healthy vs diseased | Diseased called healthy |
-|---|---|---|---|---|
-| Every photo answered | 0.71 | 0.87 | 0.93 | 2.3% |
+| | Exact disease |
+|---|---|
+| Single seeds | 0.668, 0.673, 0.659 |
+| 3 seeds averaged, every photo answered | **0.686** [0.627, 0.745] |
 
-| Threshold set for | Photos answered | Accuracy on answered photos |
-|---|---|---|
-| 80% | about 75% | about 0.84 |
-| 90% | about 53% | about 0.90 |
+| Threshold set for (on held-out training photos) | Threshold | Photos answered | Accuracy on answered photos |
+|---|---|---|---|
+| 80% | 0.320 | 75.9% | 0.802 |
+| 90% | 0.597 | 50.5% | **0.892** |
 
-These are the study's numbers; `config.json` has the exact values for these weights and the thresholds to use.
+These weights were retrained on a Mac (MPS, full precision) with the same split, seeds and schedule as the Kaggle GPU
+study, which scored 0.714 with the same method. The difference (six photos) is inside the interval. The study also
+reports crop accuracy (0.87), healthy versus diseased (0.93), and that 2.3% of diseased leaves were called healthy.
+Those numbers were not recomputed for these weights.
 
 ## Use
 ```python
