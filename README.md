@@ -79,8 +79,8 @@ Thresholds set on held-out training photos and applied once to the test set:
    to an agronomist.
 3. **The costly error is rare.** Only 2.3% of diseased leaves are called healthy when every photo is answered, and none
    among the 40% the model is most sure about.
-4. **Crop is easy, disease is hard.** The model knows the crop in 87% of photos; most remaining errors are between
-   diseases of the same crop (for example, different leaf spots on tomato), which is also where people disagree.
+4. **Crop is easy, disease is hard.** The model knows the crop in 87% of photos; about half of the remaining errors are
+   between diseases of the same crop (for example, two leaf spots on tomato).
 
 ## Run
 ```bash
