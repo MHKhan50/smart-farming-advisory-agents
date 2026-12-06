@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 hf_model/
+demo/*.onnx
+demo/example_*.jpg
+demo/meta.js
