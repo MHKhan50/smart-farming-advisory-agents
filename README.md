@@ -59,7 +59,7 @@ The GPU model's results will be added here, with the same table, when the Kaggle
 bash scripts/run.sh            # data download, tests, CPU baseline (about 4 minutes)
 ```
 Kaggle: notebook **"PlantDoc Field Advisory Abstention (GPU)"**, imported from
-`notebooks/kaggle_plantdoc_advisory_gpu.ipynb`; GPU T4 x2, Internet on, Secret `GITHUB_TOKEN`.
+`notebooks/kaggle_plantdoc_advisory_gpu.ipynb`; GPU T4 x2, Internet on.
 Output: `farmadvice_gpu_results.zip`.
 
 ## Limits
