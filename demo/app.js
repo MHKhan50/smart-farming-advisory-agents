@@ -9,8 +9,9 @@ const $ = (id) => document.getElementById(id);
 let session = null, busy = false;
 
 const pretty = (c) => {
-  if (META.healthy.includes(c)) return c.replace("_", " ").replace(/ leaf$/, "") + ": healthy leaf";
-  return c.replace("_", " ");
+  if (META.healthy.includes(c)) { const h = c.replace("_", " ").replace(/ leaf$/, ""); return h.charAt(0).toUpperCase() + h.slice(1) + ": healthy leaf"; }
+  const t = c.replace("_", " ");
+  return t.charAt(0).toUpperCase() + t.slice(1);
 };
 const cropName = (k) => { const c = META.crops[k]; return c.charAt(0).toUpperCase() + c.slice(1).replace("bell", "Bell pepper").replace("soyabean", "Soybean"); };
 
