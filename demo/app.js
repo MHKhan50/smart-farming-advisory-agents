@@ -13,7 +13,7 @@ const pretty = (c) => {
   const t = c.replace("_", " ");
   return t.charAt(0).toUpperCase() + t.slice(1);
 };
-const cropName = (k) => { const c = META.crops[k]; return c.charAt(0).toUpperCase() + c.slice(1).replace("bell", "Bell pepper").replace("soyabean", "Soybean"); };
+const cropName = (k) => { const c = ({ bell: "bell pepper", soyabean: "soybean" })[META.crops[k]] || META.crops[k]; return c.charAt(0).toUpperCase() + c.slice(1); };
 
 // Pillow-style bilinear resize (antialiased) of one channel: separable passes, triangle filter scaled by the ratio.
 export function resizeChannel(src, w, h, outW, outH) {
