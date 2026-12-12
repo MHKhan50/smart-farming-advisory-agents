@@ -42,6 +42,8 @@ Test set: 220 photos. Interval: bootstrap over photos.
 | 60% | 0.258 | 0.424 | 0.848 | 1.4% |
 | 40% | 0.318 | 0.455 | 0.875 | 2.3% |
 
+![Accuracy by share of photos answered](figures/selective_answering.png)
+
 References: majority class 0.045; the largest crop (tomato) 0.291; always answering "diseased" 0.605.
 
 **What the numbers say**
