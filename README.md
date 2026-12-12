@@ -1,5 +1,7 @@
 # Smart Farming Advisory: Leaf-Disease Advice That Knows When to Refer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128660.svg)](https://doi.org/10.5281/zenodo.25128660)
+
 **A farmer sends a photo of a leaf from the field. Should the system name the disease, or say "not sure, ask an
 agronomist"? And how often is a confident answer still wrong?**
 
