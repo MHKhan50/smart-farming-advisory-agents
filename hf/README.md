@@ -1,6 +1,5 @@
 ---
 license: cc-by-4.0
-library_name: timm
 tags: [image-classification, plant-disease, agriculture, selective-prediction, abstention, plantdoc]
 pipeline_tag: image-classification
 ---
@@ -32,13 +31,15 @@ Those numbers were not recomputed for these weights.
 
 ## Use
 ```python
-import json, timm, torch
+import json, os, timm, torch
+from huggingface_hub import snapshot_download
 from safetensors.torch import load_file
-cfg = json.load(open("config.json"))
+d = snapshot_download("MHkhan50/plantdoc-efficientnet-b0-selective-advice")
+cfg = json.load(open(os.path.join(d, "config.json")))
 models = []
 for s in (0, 1, 2):
     m = timm.create_model("efficientnet_b0", num_classes=len(cfg["classes"]))
-    m.load_state_dict(load_file(f"efficientnet_b0_seed{s}.safetensors")); models.append(m.eval())
+    m.load_state_dict(load_file(os.path.join(d, f"efficientnet_b0_seed{s}.safetensors"))); models.append(m.eval())
 # x: a batch of photos, resize 288, centre crop 256, ImageNet normalisation
 p = torch.stack([torch.softmax(m(x), 1) for m in models]).mean(0)
 answer = p.max(1).values >= cfg["advice_thresholds"]["90%"]   # otherwise: refer to an agronomist
