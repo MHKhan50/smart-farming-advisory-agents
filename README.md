@@ -105,3 +105,9 @@ dataset and were not re-checked by an agronomist; the advice levels are fixed, n
 
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. PlantDoc keeps its own licence (CC BY 4.0).
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
