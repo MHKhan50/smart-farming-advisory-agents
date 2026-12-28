@@ -1,0 +1,522 @@
+{
+ "Apple Scab Leaf": {
+  "name": {
+   "en": "Apple scab",
+   "ur-roman": "Seb ka scab"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Rake up and remove fallen leaves, where the fungus survives the winter.",
+    "Prune so air moves through the tree and leaves dry quickly.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Gire hue patte ikatthe kar ke hata dein, phaphoond inhi mein sardi guzarti hai.",
+    "Shakhon ki chhantai karein taake hawa guzre aur patte jaldi sookhein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Apple rust leaf": {
+  "name": {
+   "en": "Cedar apple rust",
+   "ur-roman": "Seb ka rust (zang)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "The fungus needs juniper (cedar) trees nearby to complete its life cycle; check for them.",
+    "Choose resistant varieties for new planting.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Ye phaphoond qareeb ke juniper (cedar) darakhton se aati hai; dekhein aas paas aise darakht to nahi.",
+    "Naye poday lagate waqt mazboot (resistant) qisam chunein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Bell_pepper leaf spot": {
+  "name": {
+   "en": "Bacterial leaf spot of pepper",
+   "ur-roman": "Shimla mirch ka bacterial dhabba"
+  },
+  "kind": "bacterial",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove spotted leaves and do not work among plants while they are wet.",
+    "Water at the base, not over the leaves; use clean seed and transplants next time.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Dhabbe wale patte tod dein, aur geele poudon mein kaam na karein.",
+    "Paani jarr mein dein, patton ke upar nahi; agli dafa saaf beej aur paneeri istemal karein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Corn Gray leaf spot": {
+  "name": {
+   "en": "Gray leaf spot of maize",
+   "ur-roman": "Makai ka grey dhabba"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Rotate away from maize for a season and bury or remove crop residue.",
+    "Use tolerant hybrids next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Agli fasal makai ke bajaye koi aur lagayein, aur purani fasal ki baqiyat hata dein ya zameen mein daba dein.",
+    "Agle season mein bardasht wali (tolerant) hybrid lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Corn leaf blight": {
+  "name": {
+   "en": "Northern leaf blight of maize",
+   "ur-roman": "Makai ka leaf blight"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Rotate crops and manage residue; the fungus survives on old leaves.",
+    "Use resistant hybrids next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Fasal badal kar lagayein aur purani baqiyat hatayein; phaphoond purane patton pe zinda rehti hai.",
+    "Agle season mein resistant hybrid lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Corn rust leaf": {
+  "name": {
+   "en": "Common rust of maize",
+   "ur-roman": "Makai ka rust (zang)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Keep watching how fast it spreads; light rust often does little harm.",
+    "Use resistant hybrids next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Dekhte rahein ke kitni tezi se phail raha hai; halka rust aksar zyada nuqsan nahi karta.",
+    "Agle season mein resistant hybrid lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Potato leaf early blight": {
+  "name": {
+   "en": "Early blight of potato",
+   "ur-roman": "Aalu ka early blight (agaiti jhulsao)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove the lowest spotted leaves and keep the crop well fed, not stressed.",
+    "Rotate away from potato and tomato next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Neeche ke dhabbe wale patte hata dein aur fasal ko khaad paani theek dein.",
+    "Agle season aalu ya tamatar ke bajaye koi aur fasal lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Potato leaf late blight": {
+  "name": {
+   "en": "Late blight of potato",
+   "ur-roman": "Aalu ka late blight (pichhaiti jhulsao)"
+  },
+  "kind": "water mould",
+  "urgent": true,
+  "steps": {
+   "en": [
+    "URGENT: late blight can destroy a field within days in cool, wet weather. Contact your agronomist today.",
+    "Remove and destroy infected plants away from the field; do not compost them.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "FORAN: thande aur geele mausam mein late blight chand dinon mein poora khet tabah kar sakta hai. Aaj hi agronomist se rabta karein.",
+    "Mutasira poday khet se door le ja kar khatam karein; khaad (compost) mein na dalein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Squash Powdery mildew leaf": {
+  "name": {
+   "en": "Powdery mildew of squash",
+   "ur-roman": "Kaddu ki safaid phaphoond (powdery mildew)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Give plants space for air to move and remove the worst leaves.",
+    "Choose resistant varieties next time.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Poudon mein faasla rakhein taake hawa guzre, aur sab se kharab patte hata dein.",
+    "Agli dafa resistant qisam lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato Early blight leaf": {
+  "name": {
+   "en": "Early blight of tomato",
+   "ur-roman": "Tamatar ka early blight"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove the lowest spotted leaves; mulch so soil does not splash onto leaves.",
+    "Water at the base and rotate away from tomato and potato.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Neeche ke dhabbe wale patte hata dein; mitti pe mulch bichhayein taake mitti patton pe na uchhle.",
+    "Paani jarr mein dein aur agli dafa tamatar ya aalu ke bajaye koi aur fasal lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato Septoria leaf spot": {
+  "name": {
+   "en": "Septoria leaf spot of tomato",
+   "ur-roman": "Tamatar ka septoria dhabba"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove spotted lower leaves and do not wet the leaves when watering.",
+    "Clear crop debris after harvest and rotate.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Neeche ke dhabbe wale patte hata dein aur paani dete waqt patte geele na karein.",
+    "Fasal ke baad baqiyat saaf karein aur fasal badlein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato leaf bacterial spot": {
+  "name": {
+   "en": "Bacterial spot of tomato",
+   "ur-roman": "Tamatar ka bacterial dhabba"
+  },
+  "kind": "bacterial",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove spotted leaves and avoid working among wet plants.",
+    "Water at the base; use clean seed and transplants next time.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Dhabbe wale patte hata dein aur geele poudon mein kaam na karein.",
+    "Paani jarr mein dein; agli dafa saaf beej aur paneeri lein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato leaf late blight": {
+  "name": {
+   "en": "Late blight of tomato",
+   "ur-roman": "Tamatar ka late blight"
+  },
+  "kind": "water mould",
+  "urgent": true,
+  "steps": {
+   "en": [
+    "URGENT: late blight spreads very fast in cool, wet weather. Contact your agronomist today.",
+    "Remove and destroy infected plants away from the field; do not compost them.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "FORAN: thande geele mausam mein late blight bohat tezi se phailta hai. Aaj hi agronomist se rabta karein.",
+    "Mutasira poday khet se door le ja kar khatam karein; compost mein na dalein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato leaf mosaic virus": {
+  "name": {
+   "en": "Tomato mosaic virus",
+   "ur-roman": "Tamatar ka mosaic virus"
+  },
+  "kind": "virus",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "There is no cure: pull out and remove infected plants.",
+    "Wash hands and tools after touching infected plants; choose resistant varieties.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Is ka koi ilaaj nahi: mutasira poday ukhaad kar hata dein.",
+    "Mutasira poday chhoone ke baad haath aur auzaar dhoyein; resistant qisam lagayein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato leaf yellow virus": {
+  "name": {
+   "en": "Tomato yellow leaf curl virus",
+   "ur-roman": "Tamatar ka peela patta-murorh virus"
+  },
+  "kind": "virus (spread by whitefly)",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "There is no cure: remove infected plants early.",
+    "Control whitefly, which spreads it: yellow sticky traps and insect net on nurseries.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Is ka koi ilaaj nahi: mutasira poday jaldi hata dein.",
+    "Safaid makhi (whitefly) ko qaboo karein jo ise phailati hai: peele chipakne wale traps aur nursery pe jaali.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato mold leaf": {
+  "name": {
+   "en": "Leaf mould of tomato",
+   "ur-roman": "Tamatar ki patte ki phaphoond (leaf mould)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Lower the humidity: more ventilation, wider spacing, no evening watering.",
+    "Remove the affected leaves.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Nami kam karein: zyada hawa, poudon mein faasla, aur shaam ko paani na dein.",
+    "Mutasira patte hata dein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Tomato two spotted spider mites leaf": {
+  "name": {
+   "en": "Two-spotted spider mite (a pest)",
+   "ur-roman": "Tamatar pe laal makri (spider mite)"
+  },
+  "kind": "pest",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Check the underside of leaves for tiny mites and webbing; they thrive in hot, dry weather.",
+    "A strong water spray on the underside and removing badly infested leaves helps.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Patton ke neeche bareek keeron aur jaale ko dekhein; ye garam khushk mausam mein barhte hain.",
+    "Patton ke neeche paani ki tez dhaar aur bohat mutasira patte hatana faida deta hai.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "grape leaf black rot": {
+  "name": {
+   "en": "Black rot of grape",
+   "ur-roman": "Angoor ka kaala galao (black rot)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove shrivelled (mummified) berries and spotted leaves; the fungus survives in them.",
+    "Prune for airflow.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Sookhe hue (mummy) daane aur dhabbe wale patte hata dein; phaphoond inhi mein rehti hai.",
+    "Hawa ke liye chhantai karein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Apple leaf": {
+  "name": {
+   "en": "Healthy apple leaf",
+   "ur-roman": "Sehatmand patta (apple)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Bell_pepper leaf": {
+  "name": {
+   "en": "Healthy bell pepper leaf",
+   "ur-roman": "Sehatmand patta (bell pepper)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Blueberry leaf": {
+  "name": {
+   "en": "Healthy blueberry leaf",
+   "ur-roman": "Sehatmand patta (blueberry)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Cherry leaf": {
+  "name": {
+   "en": "Healthy cherry leaf",
+   "ur-roman": "Sehatmand patta (cherry)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Peach leaf": {
+  "name": {
+   "en": "Healthy peach leaf",
+   "ur-roman": "Sehatmand patta (peach)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Raspberry leaf": {
+  "name": {
+   "en": "Healthy raspberry leaf",
+   "ur-roman": "Sehatmand patta (raspberry)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Soyabean leaf": {
+  "name": {
+   "en": "Healthy soyabean leaf",
+   "ur-roman": "Sehatmand patta (soyabean)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Strawberry leaf": {
+  "name": {
+   "en": "Healthy strawberry leaf",
+   "ur-roman": "Sehatmand patta (strawberry)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Tomato leaf": {
+  "name": {
+   "en": "Healthy tomato leaf",
+   "ur-roman": "Sehatmand patta (tomato)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "grape leaf": {
+  "name": {
+   "en": "Healthy grape leaf",
+   "ur-roman": "Sehatmand patta (grape)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease seen on this leaf. Check other plants too, and send another photo if spots appear."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ }
+}

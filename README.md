@@ -87,6 +87,34 @@ Thresholds set on held-out training photos and applied once to the test set:
 4. **Crop is easy, disease is hard.** The model knows the crop in 87% of photos; about half of the remaining errors are
    between diseases of the same crop (for example, two leaf spots on tomato).
 
+## Use it: a leaf photo in, advice out
+
+The evaluated model, as a tool a farmer or a field officer can use. It runs on a laptop, offline after a one-time
+50 MB download, and prints a message ready to paste into WhatsApp.
+
+```bash
+pip install -e ".[advisor]"
+python -m farmadvice.advisor leaf.jpg                    # English
+python -m farmadvice.advisor leaf.jpg --lang ur-roman    # Roman Urdu
+```
+
+- **The decision is the evaluated one.** The ONNX export of the 3-seed ensemble and its thresholds come from the
+  same files as the browser demo (Space `MHkhan50/leaf-check`). At or above the 90% threshold the disease is named
+  (right 90% of the time on the clean test set, half of the photos); above the 80% threshold it says "probably,
+  confirm with an agronomist"; below, it does not name a disease and refers the photo.
+- **Advice cards** for all 28 classes, in English and Roman Urdu (`src/farmadvice/advice_cards.json`): what it is
+  (fungus, bacterium, virus, water mould or pest) and the first steps that need no chemical. For sprays, every card
+  sends the farmer to an agronomist or a registered dealer and the product label; no product or dose is named.
+- **Late blight is urgent**, even when the model is unsure between it and a milder disease (probability 0.2 or
+  more), because it can destroy a field in days.
+- Every message says what the model does **not** know: it has not been trained on wheat, cotton or rice.
+
+### Fit for Pakistan: what is missing
+PlantDoc covers tomato, potato, maize and pepper, which are grown in Pakistan, but not the main field crops.
+Before offering this to farmers in Punjab, the next steps are: wheat rust and cotton leaf curl photos with
+agronomist labels, Urdu-script and voice messages, and delivery through WhatsApp (the business agent ULAK can
+carry the message).
+
 ## Run
 ```bash
 bash scripts/run.sh            # data download, tests, CPU baseline (about 4 minutes)

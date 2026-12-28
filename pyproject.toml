@@ -7,6 +7,12 @@ dependencies = ["numpy", "scikit-learn", "scikit-image", "pillow"]
 license = {text = "MIT"}
 authors = [{name = "Muzammal Hussain"}]
 
+[project.optional-dependencies]
+advisor = ["onnxruntime>=1.17", "huggingface_hub>=0.23"]
+
+[tool.setuptools.package-data]
+farmadvice = ["advice_cards.json"]
+
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
