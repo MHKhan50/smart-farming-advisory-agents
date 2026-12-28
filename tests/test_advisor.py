@@ -64,3 +64,8 @@ def test_preprocess_matches_training_shape(tmp_path):
     Image.fromarray((np.random.rand(300, 500, 3) * 255).astype("uint8")).save(p)
     x = preprocess(p)
     assert x.shape == (1, 3, 256, 256) and x.dtype == np.float32 and abs(float(x.mean())) < 3
+
+
+def test_healthy_names_use_local_crop_words():
+    assert CARDS["Apple leaf"]["name"]["ur-roman"] == "Sehatmand patta (seb)"
+    assert CARDS["Bell_pepper leaf"]["name"]["en"] == "Healthy bell pepper leaf"

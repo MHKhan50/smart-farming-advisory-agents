@@ -362,7 +362,7 @@
  "Apple leaf": {
   "name": {
    "en": "Healthy apple leaf",
-   "ur-roman": "Sehatmand patta (apple)"
+   "ur-roman": "Sehatmand patta (seb)"
   },
   "kind": "healthy",
   "urgent": false,
@@ -378,7 +378,7 @@
  "Bell_pepper leaf": {
   "name": {
    "en": "Healthy bell pepper leaf",
-   "ur-roman": "Sehatmand patta (bell pepper)"
+   "ur-roman": "Sehatmand patta (shimla mirch)"
   },
   "kind": "healthy",
   "urgent": false,
@@ -426,7 +426,7 @@
  "Peach leaf": {
   "name": {
    "en": "Healthy peach leaf",
-   "ur-roman": "Sehatmand patta (peach)"
+   "ur-roman": "Sehatmand patta (aaroo)"
   },
   "kind": "healthy",
   "urgent": false,
@@ -457,7 +457,7 @@
  },
  "Soyabean leaf": {
   "name": {
-   "en": "Healthy soyabean leaf",
+   "en": "Healthy soybean leaf",
    "ur-roman": "Sehatmand patta (soyabean)"
   },
   "kind": "healthy",
@@ -490,7 +490,7 @@
  "Tomato leaf": {
   "name": {
    "en": "Healthy tomato leaf",
-   "ur-roman": "Sehatmand patta (tomato)"
+   "ur-roman": "Sehatmand patta (tamatar)"
   },
   "kind": "healthy",
   "urgent": false,
@@ -506,7 +506,7 @@
  "grape leaf": {
   "name": {
    "en": "Healthy grape leaf",
-   "ur-roman": "Sehatmand patta (grape)"
+   "ur-roman": "Sehatmand patta (angoor)"
   },
   "kind": "healthy",
   "urgent": false,
