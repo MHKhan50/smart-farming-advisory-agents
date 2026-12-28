@@ -96,6 +96,7 @@ The evaluated model, as a tool a farmer or a field officer can use. It runs on a
 pip install -e ".[advisor]"
 python -m farmadvice.advisor leaf.jpg                    # English
 python -m farmadvice.advisor leaf.jpg --lang ur-roman    # Roman Urdu
+python -m farmadvice.advisor --examples                  # 3 test photos + a check against the exported model
 ```
 
 - **The decision is the evaluated one.** The ONNX export of the 3-seed ensemble and its thresholds come from the

@@ -107,11 +107,27 @@ def message(d: Dict, lang: str = "en") -> str:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="farmadvice.advisor")
-    ap.add_argument("photos", nargs="+")
+    ap.add_argument("photos", nargs="*", help="leaf photos (jpg/png)")
+    ap.add_argument("--examples", action="store_true",
+                    help="run the 3 test photos from the demo and check the result matches the exported model")
     ap.add_argument("--lang", default="en", choices=list(TEXT))
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
+    missing = [p for p in a.photos if not Path(p).is_file()]
+    if missing or not (a.photos or a.examples):
+        ap.error(f"no such photo: {missing[0]}" if missing else "give a leaf photo, or --examples")
     sess, meta = load()
+    if a.examples:
+        from huggingface_hub import hf_hub_download
+
+        worst = 0.0
+        for ex, ref in zip(meta["examples"], meta["reference_probs"]):
+            ph = hf_hub_download(SPACE, ex["file"], repo_type="space")
+            probs = sess.run(None, {"image": preprocess(ph)})[0][0]
+            worst = max(worst, float(np.abs(np.asarray(probs) - np.asarray(ref)).max()))
+            print(f"== {ex['file']} (true label: {ex['label']})\n{message(decide(probs, meta), a.lang)}\n")
+        print(f"Check against the exported model: largest probability difference {worst:.4f} "
+              + ("(OK)" if worst < 0.05 else "(TOO LARGE: preprocessing differs from training)"))
     for ph in a.photos:
         probs = sess.run(None, {"image": preprocess(ph)})[0][0]
         d = decide(probs, meta)
