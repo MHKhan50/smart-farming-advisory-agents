@@ -518,5 +518,313 @@
     "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
    ]
   }
+ },
+ "Wheat black point": {
+  "name": {
+   "en": "Black point of wheat",
+   "ur-roman": "Gandum ka black point (daane ka kala sira)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Black point shows on the grain; it is worse when rain or humidity comes at grain filling.",
+    "Do not keep badly affected grain for seed; sow certified, clean seed next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Black point daane pe nazar aata hai; daana bharte waqt barish ya nami ho to zyada hota hai.",
+    "Zyada mutasir daana beej ke liye na rakhein; agle season tasdeeq shuda saaf beej boyein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Wheat fusarium foot rot": {
+  "name": {
+   "en": "Fusarium foot rot of wheat",
+   "ur-roman": "Gandum ki jar ka galna (fusarium foot rot)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "The base of the stem turns brown and the plant weakens; it is worse in dry, stressed crops.",
+    "Rotate with a non-cereal crop and do not leave infected stubble in the field.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Tanay ka nichla hissa bhoora ho jata hai aur poda kamzor hota hai; khushk aur kamzor fasal mein zyada hota hai.",
+    "Agli dafa gandum ke bajaye koi ghair-anaaj fasal lagayein aur mutasir naar (stubble) khet mein na chhorein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Wheat blast": {
+  "name": {
+   "en": "Wheat blast",
+   "ur-roman": "Gandum ka blast"
+  },
+  "kind": "fungal",
+  "urgent": true,
+  "steps": {
+   "en": [
+    "Wheat blast can destroy a crop quickly. Tell your agriculture extension officer or agronomist today.",
+    "Do not use grain from this field as seed, and do not move it to other areas for sowing.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Gandum ka blast fasal ko bohat tezi se tabah kar sakta hai. Aaj hi mehkama zarat ke officer ya agronomist ko batayein.",
+    "Is khet ka daana beej ke liye istemal na karein aur bone ke liye doosre ilaqon mein na bhejein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Wheat leaf blight": {
+  "name": {
+   "en": "Leaf blight of wheat",
+   "ur-roman": "Gandum ke patton ka jhulsao (leaf blight)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Remove volunteer wheat and infected stubble, where the fungus survives.",
+    "Avoid very dense sowing and too much nitrogen, which keep leaves wet and soft.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Khud ugi hui gandum aur mutasir naar hata dein, phaphoond inhi mein bachti hai.",
+    "Bohat ghani bijai aur zyada nitrogen (urea) se bachein, is se patte geele aur naram rehte hain.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Wheat leaf": {
+  "name": {
+   "en": "Healthy wheat leaf",
+   "ur-roman": "Sehatmand patta (gandum)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease was seen on this leaf. Check other plants too, and send a new photo if you see spots."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Cotton bacterial blight": {
+  "name": {
+   "en": "Bacterial blight of cotton",
+   "ur-roman": "Kapas ka bacterial blight"
+  },
+  "kind": "bacterial",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Sow acid-delinted, certified seed of a tolerant variety next season.",
+    "Avoid working in the field when leaves are wet, so the bacteria are not spread.",
+    "Ask your agronomist before any spray (fungicides do not control bacteria); if a product is advised, follow the label."
+   ],
+   "ur-roman": [
+    "Agle season tasdeeq shuda, saaf kiya hua (delinted) beej aur bardasht wali qisam boyein.",
+    "Jab patte geele hon to khet mein kaam na karein, taake bacteria na phailein.",
+    "Kisi bhi spray se pehle agronomist se poochein (phaphoond ki dawai bacteria pe asar nahi karti); agar koi dawai batayein to label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Cotton leaf curl virus": {
+  "name": {
+   "en": "Cotton leaf curl virus",
+   "ur-roman": "Kapas ka patta marod virus"
+  },
+  "kind": "virus",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "The virus is spread by whitefly; there is no cure for an infected plant.",
+    "Remove badly curled young plants early and keep weeds down, where whitefly breeds.",
+    "Ask your agronomist about whitefly control and tolerant varieties for next season."
+   ],
+   "ur-roman": [
+    "Ye virus safed makhi (whitefly) phailati hai; mutasir poday ka koi ilaaj nahi.",
+    "Shuru mein hi zyada mure hue chhote poday nikaal dein aur jari bootiyan saaf rakhein, safed makhi inhi pe palti hai.",
+    "Safed makhi ke control aur agle season ki bardasht wali qisam ke liye apne agronomist se mashwara karein."
+   ]
+  }
+ },
+ "Cotton herbicide damage": {
+  "name": {
+   "en": "Herbicide damage on cotton",
+   "ur-roman": "Kapas pe jari boti maar dawai ka nuqsan"
+  },
+  "kind": "abiotic",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "This is damage from a weed killer, not a disease; it does not spread from plant to plant.",
+    "Check whether a herbicide drifted from a nearby field, or a sprayer was not cleaned before use.",
+    "Give the crop water and normal care; ask your agronomist if new leaves also come out damaged."
+   ],
+   "ur-roman": [
+    "Ye jari boti maar dawai (herbicide) ka nuqsan hai, bimari nahi; ek poday se doosre ko nahi phailta.",
+    "Dekhein ke qareeb ke khet se dawai hawa se to nahi aayi, ya spray machine istemal se pehle saaf nahi ki gayi.",
+    "Fasal ko paani aur maamool ki dekh bhaal dein; naye patte bhi kharab niklein to agronomist se poochein."
+   ]
+  }
+ },
+ "Cotton jassid damage": {
+  "name": {
+   "en": "Jassid (leafhopper) damage on cotton",
+   "ur-roman": "Kapas pe jassid (tela) ka nuqsan"
+  },
+  "kind": "pest",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Jassids suck sap from the underside of leaves; edges turn yellow, then red, and curl down.",
+    "Count jassids on the underside of leaves in several places before deciding to spray.",
+    "Ask your agronomist or a registered dealer whether the count needs a spray, and follow the label."
+   ],
+   "ur-roman": [
+    "Jassid (tela) patte ke neeche se ras choosta hai; kinare pehle peele, phir laal ho kar neeche murte hain.",
+    "Spray ka faisla karne se pehle khet ke kai hisson mein patton ke neeche jassid ginein.",
+    "Agronomist ya registered dealer se poochein ke kya itni tadaad pe spray zaroori hai, aur label pe amal karein."
+   ]
+  }
+ },
+ "Cotton leaf reddening": {
+  "name": {
+   "en": "Leaf reddening in cotton",
+   "ur-roman": "Kapas ke patton ka laal hona"
+  },
+  "kind": "abiotic",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Reddening often comes from a lack of nutrients (often magnesium or nitrogen), water stress, cold nights or the end of the season.",
+    "Have the soil tested before adding fertiliser.",
+    "Ask your agronomist if the reddening spreads quickly on young plants."
+   ],
+   "ur-roman": [
+    "Patte laal hona aksar ghiza ki kami (aksar magnesium ya nitrogen), paani ki kami, thandi raaton ya season ke aakhir ki wajah se hota hai.",
+    "Khaad dalne se pehle mitti ka test karwa lein.",
+    "Chhote podon pe ye tezi se phaile to agronomist se poochein."
+   ]
+  }
+ },
+ "Cotton leaf variegation": {
+  "name": {
+   "en": "Leaf variegation in cotton",
+   "ur-roman": "Kapas ke patton pe be-tarteeb rang"
+  },
+  "kind": "abiotic",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Patchy colour on leaves can come from a lack of nutrients, the variety itself or an early virus infection.",
+    "Watch new leaves for curling; if they curl, treat it as possible leaf curl virus and ask your agronomist.",
+    "Have the soil tested before adding fertiliser."
+   ],
+   "ur-roman": [
+    "Patton pe be-tarteeb rang ghiza ki kami, qisam ki khasiyat ya virus ki shuruaat se ho sakta hai.",
+    "Naye patton pe nazar rakhein; agar murne lagein to isay patta marod virus samajh kar agronomist se poochein.",
+    "Khaad dalne se pehle mitti ka test karwa lein."
+   ]
+  }
+ },
+ "Cotton leaf": {
+  "name": {
+   "en": "Healthy cotton leaf",
+   "ur-roman": "Sehatmand patta (kapas)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease was seen on this leaf. Check other plants too, and send a new photo if you see spots."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
+ },
+ "Rice bacterial leaf blight": {
+  "name": {
+   "en": "Bacterial leaf blight of rice",
+   "ur-roman": "Chawal ka bacterial leaf blight"
+  },
+  "kind": "bacterial",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Do not give extra nitrogen (urea) to an affected field; it makes the disease worse.",
+    "Drain the field for a few days if possible, and remove weeds on the bunds.",
+    "Ask your agronomist before any spray (fungicides do not control bacteria); if a product is advised, follow the label. Use a resistant variety next season."
+   ],
+   "ur-roman": [
+    "Mutasir khet mein mazeed nitrogen (urea) na dalein; is se bimari barhti hai.",
+    "Mumkin ho to kuch din ke liye khet ka paani nikaal dein, aur watton pe jari bootiyan saaf karein.",
+    "Kisi bhi spray se pehle agronomist se poochein (phaphoond ki dawai bacteria pe asar nahi karti); agar koi dawai batayein to label ki hidayat pe amal karein. Agle season mazboot qisam lagayein."
+   ]
+  }
+ },
+ "Rice brown spot": {
+  "name": {
+   "en": "Brown spot of rice",
+   "ur-roman": "Chawal ka bhoora dhabba (brown spot)"
+  },
+  "kind": "fungal",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Brown spot is common in weak crops and poor soils; have the soil tested and feed the crop as advised.",
+    "Use clean, certified seed next season.",
+    "If a spray is needed, ask your agronomist or a registered dealer for a product registered for this crop and disease, and follow the label."
+   ],
+   "ur-roman": [
+    "Bhoora dhabba kamzor fasal aur kamzor mitti mein zyada hota hai; mitti ka test karwa ke mashwaray ke mutabiq khaad dein.",
+    "Agle season saaf, tasdeeq shuda beej istemal karein.",
+    "Agar spray ki zaroorat ho to apne agronomist ya registered dealer se is fasal aur bimari ke liye registered dawai poochein, aur label ki hidayat pe amal karein."
+   ]
+  }
+ },
+ "Rice tungro virus": {
+  "name": {
+   "en": "Rice tungro virus",
+   "ur-roman": "Chawal ka tungro virus"
+  },
+  "kind": "virus",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "Tungro is spread by green leafhoppers; there is no cure for an infected plant.",
+    "Pull out infected plants early to slow the spread, and keep the nursery free of leafhoppers.",
+    "Ask your agronomist about leafhopper control and resistant varieties for next season."
+   ],
+   "ur-roman": [
+    "Tungro sabz tela (green leafhopper) phailata hai; mutasir poday ka koi ilaaj nahi.",
+    "Phailao kam karne ke liye mutasir poday shuru mein hi ukhaad dein, aur paneeri ko tele se bachayein.",
+    "Tele ke control aur agle season ki mazboot qisam ke liye apne agronomist se mashwara karein."
+   ]
+  }
+ },
+ "Rice leaf": {
+  "name": {
+   "en": "Healthy rice leaf",
+   "ur-roman": "Sehatmand patta (chawal)"
+  },
+  "kind": "healthy",
+  "urgent": false,
+  "steps": {
+   "en": [
+    "No disease was seen on this leaf. Check other plants too, and send a new photo if you see spots."
+   ],
+   "ur-roman": [
+    "Is patte pe koi bimari nazar nahi aayi. Doosre poday bhi dekhein, aur dhabbe nazar aayein to nayi tasveer bhejein."
+   ]
+  }
  }
 }

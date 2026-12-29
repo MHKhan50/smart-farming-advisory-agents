@@ -123,6 +123,31 @@ The same adviser answers farmers on WhatsApp through
 dealer's pack with `photo_advice: leaf` turns a farmer's leaf photo into a drafted reply in the farmer's language,
 which a person at the dealer checks and sends. Nothing goes to the farmer without that approval.
 
+## Version 2: wheat, cotton and rice (training)
+
+Version 1 does not know the crops Punjab farmers grow most. Version 2 trains one model on PlantDoc's 13 crops plus
+wheat, cotton and rice, with the same recipe (EfficientNet-B0, three seeds, the same "ask an agronomist"
+thresholds), so both versions are compared on the same PlantDoc test photos. Its results will be added here once
+the run has finished and been checked; until then the adviser and the demo use version 1.
+
+| Crop | Dataset (CC BY 4.0) | Original photos | Classes |
+|---|---|---|---|
+| Wheat | Disease Dataset of Wheat, [doi:10.17632/5gc7hwydwg.1](https://doi.org/10.17632/5gc7hwydwg.1) | 1,603 | black point, fusarium foot rot, leaf blight, wheat blast, healthy |
+| Cotton | SAR-CLD-2024, [doi:10.17632/b3jy2p6k8w.2](https://doi.org/10.17632/b3jy2p6k8w.2) | 2,137 | bacterial blight, leaf curl virus, herbicide damage, jassid damage, leaf reddening, leaf variegation, healthy |
+| Rice | RiceLeafBD, [doi:10.17632/kx9rx8p2mz.1](https://doi.org/10.17632/kx9rx8p2mz.1) | 1,555 | bacterial leaf blight, brown spot, tungro virus, healthy |
+
+Only the original photos are used: the published augmented copies are flips and rotations of the same photos and
+would put one leaf in both training and test. Near-duplicate photos are removed before the 70/15/15 split, and
+classes are read from folder names by fixed rules (`src/farmadvice/pkcrops.py`); folders that match no rule are
+reported, not guessed. All three datasets were photographed in Bangladesh, so results on Pakistani fields still need
+checking with local photos. Every new class has an advice card in English and Roman Urdu; wheat blast is always
+marked urgent.
+
+```bash
+bash scripts/launch_kaggle_v2.sh       # Kaggle notebook leaf-advisor-v2-gpu (GPU T4, about 2 hours)
+python3 scripts/train_v2.py leaf_v2    # or on a Mac or another GPU
+```
+
 ## Run
 ```bash
 bash scripts/run.sh            # data download, tests, CPU baseline (about 4 minutes)

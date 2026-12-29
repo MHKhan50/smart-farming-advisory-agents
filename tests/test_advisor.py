@@ -19,7 +19,7 @@ def probs(top, p, second=None, q=0.0):
 
 
 def test_cards_cover_every_class_in_both_languages():
-    assert len(CARDS) == 28 and set(HEALTHY) <= set(CARDS)
+    assert len(CARDS) == 44 and set(HEALTHY) <= set(CARDS)          # 28 PlantDoc + 16 wheat, cotton, rice
     for c in CARDS.values():
         assert set(c["name"]) == set(c["steps"]) == set(TEXT)
         assert len(c["steps"]["en"]) == len(c["steps"]["ur-roman"])
@@ -29,7 +29,7 @@ def test_no_card_names_a_chemical_or_a_dose():
     text = json.dumps(CARDS).lower()
     for w in ("mancozeb", "chlorothalonil", "imidacloprid", "ml per", "g per litre", "gram per"):
         assert w not in text
-    sick = [c for c in CARDS.values() if c["kind"] not in ("healthy", "virus", "virus (spread by whitefly)")]
+    sick = [c for c in CARDS.values() if c["kind"] not in ("healthy", "virus", "virus (spread by whitefly)", "abiotic")]
     assert all("label" in c["steps"]["en"][-1] for c in sick)
 
 

@@ -32,7 +32,9 @@ TEXT = {
            "healthy_p": "Chance the leaf is diseased: {p}%", "steps": "What to do", "urgent": "URGENT",
            "tip": "For a better answer: one leaf, in daylight, filling the photo, both spots and healthy part visible.",
            "scope": "This model knows 13 crops (tomato, potato, maize, pepper, apple, grape and others). It has not "
-                    "been trained on wheat, cotton or rice."},
+                    "been trained on wheat, cotton or rice.",
+           "scope2": "This model knows wheat, cotton, rice and 13 other crops (tomato, potato, maize, pepper, apple, "
+                     "grape and others)."},
     "ur-roman": {"sure": "Ghaliban: {n}", "probably": "Shayad: {n} (agronomist se tasdeeq karwa lein)",
                  "unsure": "Pakka nahi keh sakte. Tasveer se bimari ka naam batana mumkin nahi; poda kisi agronomist "
                            "ko dikhayein.",
@@ -40,7 +42,9 @@ TEXT = {
                  "tip": "Behtar jawab ke liye: ek patta, din ki roshni mein, poori tasveer mein, dhabbe aur sehatmand "
                         "hissa dono nazar aayein.",
                  "scope": "Ye model 13 faslein pehchanta hai (tamatar, aalu, makai, mirch, seb, angoor waghera). "
-                          "Gandum, kapas ya chawal pe train nahi hua."},
+                          "Gandum, kapas ya chawal pe train nahi hua.",
+                 "scope2": "Ye model gandum, kapas, chawal aur 13 aur faslein (tamatar, aalu, makai, mirch, seb, "
+                           "angoor waghera) pehchanta hai."},
 }
 
 
@@ -78,10 +82,11 @@ def decide(probs: Sequence[float], meta: Dict) -> Dict:
     p_dis = float(sum(v for c, v in zip(meta["classes"], p) if c not in healthy))
     cls = meta["classes"][k]
     # late blight is urgent even when the model is unsure between it and something milder
-    late = [c for c in meta["classes"] if "late blight" in c]
+    late = [c for c in meta["classes"] if "late blight" in c or c == "Wheat blast"]
     urgent = CARDS[cls]["urgent"] if level != "unsure" else any(
         p[meta["classes"].index(c)] >= 0.2 for c in late)
     return {"class": cls, "p": float(p[k]), "level": level, "p_diseased": p_dis, "urgent": bool(urgent),
+            "v2": "wheat" in meta.get("crops", []),
             "top3": [(meta["classes"][i], float(p[i])) for i in np.argsort(-p)[:3]]}
 
 
@@ -93,7 +98,11 @@ def message(d: Dict, lang: str = "en") -> str:
     if d["level"] == "unsure":
         lines.append(t["unsure"])
         if d["urgent"]:
-            lines.append(CARDS["Potato leaf late blight"]["steps"][lang][0])
+            lines.append(CARDS["Potato leaf late blight"]["steps"][lang][0] if not d.get("v2") else
+                         {"en": "It may be a fast-spreading disease (late blight or wheat blast): show the plant to "
+                                "an agronomist today.",
+                          "ur-roman": "Ye tezi se phailne wali bimari (late blight ya gandum ka blast) ho sakti hai: "
+                                      "aaj hi poda agronomist ko dikhayein."}[lang])
     else:
         card = CARDS[d["class"]]
         lines.append(t[d["level"]].format(n=card["name"][lang]))
@@ -101,7 +110,7 @@ def message(d: Dict, lang: str = "en") -> str:
             lines.append(t["healthy_p"].format(p=round(d["p_diseased"] * 100)))
         lines.append(f"\n{t['steps']}:")
         lines += [f"- {s}" for s in card["steps"][lang]]
-    lines += ["", t["tip"], t["scope"]]
+    lines += ["", t["tip"], t["scope2" if d.get("v2") else "scope"]]
     return "\n".join(lines)
 
 
