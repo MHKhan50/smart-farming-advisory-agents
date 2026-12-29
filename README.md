@@ -116,6 +116,13 @@ Before offering this to farmers in Punjab, the next steps are: wheat rust and co
 agronomist labels, Urdu-script and voice messages, and delivery through WhatsApp (the business agent ULAK can
 carry the message).
 
+### On WhatsApp
+
+The same adviser answers farmers on WhatsApp through
+[ULAK](https://github.com/MHKhan50/ulak-whatsapp-agent), the WhatsApp business agent: a seed or fertiliser
+dealer's pack with `photo_advice: leaf` turns a farmer's leaf photo into a drafted reply in the farmer's language,
+which a person at the dealer checks and sends. Nothing goes to the farmer without that approval.
+
 ## Run
 ```bash
 bash scripts/run.sh            # data download, tests, CPU baseline (about 4 minutes)
