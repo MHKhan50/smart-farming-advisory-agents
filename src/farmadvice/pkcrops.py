@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -150,11 +151,31 @@ def split(items: List[Dict], seed: int = 0, test: float = 0.15, val: float = 0.1
     return out
 
 
-def _get(url: str, dest: Path) -> Path:
-    req = urllib.request.Request(url, headers={"User-Agent": "farmadvice/0.2"})
-    with urllib.request.urlopen(req, timeout=600) as r, open(dest, "wb") as f:
-        shutil.copyfileobj(r, f)
-    return dest
+def _get(url: str, dest: Path, tries: int = 30) -> Path:
+    """Downloads with resume: a dropped connection continues from where it stopped instead of starting again."""
+    import time
+
+    for attempt in range(tries):
+        have = dest.stat().st_size if dest.exists() else 0
+        headers = {"User-Agent": "farmadvice/0.2"}
+        if have:
+            headers["Range"] = f"bytes={have}-"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as r:
+                if have and r.status != 206:                       # server ignored the range: start again
+                    have = 0
+                with open(dest, "ab" if have else "wb") as f:
+                    shutil.copyfileobj(r, f, 1 << 20)
+            return dest
+        except urllib.error.HTTPError as e:
+            if e.code == 416:                                      # already complete
+                return dest
+            if e.code in (403, 404):
+                raise
+        except Exception as e:                                     # connection reset, timeout
+            print(f"download interrupted ({e}); resuming ({attempt + 1}/{tries})", flush=True)
+            time.sleep(min(60, 5 * (attempt + 1)))
+    raise RuntimeError(f"could not download {url}")
 
 
 def _files(ds: Dict) -> List[Dict]:

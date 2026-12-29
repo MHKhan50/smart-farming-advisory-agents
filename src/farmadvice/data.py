@@ -5,7 +5,6 @@ The official split leaks: some test photos are also in train, a few under a diff
 every test photo whose perceptual hash is within a small distance of a train photo, and reports what it removed."""
 from __future__ import annotations
 
-import subprocess
 from pathlib import Path
 from typing import Dict, List
 
@@ -17,11 +16,28 @@ HEALTHY = {"Apple leaf", "Bell_pepper leaf", "Blueberry leaf", "Cherry leaf", "P
            "Soyabean leaf", "Strawberry leaf", "Tomato leaf", "grape leaf"}
 
 
+ARCHIVE = "https://github.com/pratikkayal/PlantDoc-Dataset/archive/refs/heads/master.zip"
+
+
 def fetch(root: str = "data") -> Path:
+    """The authors' repository as a zip archive, downloaded with resume (a git clone of 1.9 GB cannot resume after a
+    dropped connection)."""
     p = Path(root) / "PlantDoc-Dataset"
-    if not p.exists():
-        p.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["git", "clone", "-q", "--depth", "1", REPO, str(p)], check=True)
+    if (p / "train").is_dir() and (p / "test").is_dir():
+        return p
+    import shutil
+    import zipfile
+
+    from .pkcrops import _get
+
+    p.parent.mkdir(parents=True, exist_ok=True)
+    z = _get(ARCHIVE, Path(root) / "plantdoc.zip")
+    with zipfile.ZipFile(z) as f:
+        f.extractall(root)
+    if p.exists():
+        shutil.rmtree(p)
+    (Path(root) / "PlantDoc-Dataset-master").rename(p)
+    z.unlink()
     return p
 
 
