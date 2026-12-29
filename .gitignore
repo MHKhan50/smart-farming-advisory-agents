@@ -1,8 +1,10 @@
-data/
-__pycache__/
 *.pyc
 .pytest_cache/
-hf_model/
+__pycache__/
+data/
 demo/*.onnx
 demo/example_*.jpg
 demo/meta.js
+hf_model/
+leaf_v2/
+leaf_v2_train.log

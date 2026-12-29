@@ -11,6 +11,11 @@ cat > "$D/kernel-metadata.json" <<J
  "language": "python", "kernel_type": "notebook", "is_private": true, "enable_gpu": true, "enable_internet": true,
  "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
 J
-kaggle kernels push -p "$D"
+OUTPUT=$(kaggle kernels push -p "$D" 2>&1 | grep -v -i "warn")
+echo "$OUTPUT"
+if echo "$OUTPUT" | grep -qi "error"; then
+  echo "Not started. On a Mac instead:  bash scripts/train_v2_mac.sh"
+  exit 1
+fi
 echo "Progress: https://www.kaggle.com/code/$U/leaf-advisor-v2-gpu"
 echo "When it finishes:  kaggle kernels output $U/leaf-advisor-v2-gpu -p ~/Downloads/leaf-v2"
