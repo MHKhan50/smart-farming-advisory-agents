@@ -13,6 +13,17 @@ photos are harder: mixed backgrounds, several leaves, poor light. This project u
 **selective advice**: the system answers only when it is confident and refers the rest. It reports advice at three
 levels (crop, healthy vs diseased, exact disease) and the costly error, **a diseased leaf called healthy**.
 
+## Easy start (no terminal needed)
+
+1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.
+2. On a Mac, double-click **`start.command`** (the first time, right-click → Open, because it was downloaded).
+   On Windows or Linux, run `python -m farmadvice.ui` after `pip install -e ".[advisor]"`.
+3. A page opens in your browser. Pick the task, choose your files, press **Run**. The result and every file it
+   writes appear on the page, with download links.
+
+The page runs only on your computer and needs the private link printed in the window; nothing is uploaded anywhere.
+It is built from the command line, so it always offers exactly what the tool can do.
+
 ## Data
 **PlantDoc** (Singh et al., 2020, CODS-COMAD; CC BY 4.0): 2,576 field photos, 13 crops, 28 classes (10 healthy, 18
 diseased). Downloaded from the authors' GitHub repository into `data/`; not committed.
