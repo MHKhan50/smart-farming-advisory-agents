@@ -165,6 +165,11 @@ dataset and were not re-checked by an agronomist; the advice levels are fixed, n
 - Hughes and Salathé (2015). An open access repository of images on plant health (PlantVillage). arXiv:1511.08060.
 - Geifman and El-Yaniv (2017). Selective classification for deep neural networks. NeurIPS.
 
+## Datasets, models and demos
+
+- PlantDoc model (Hugging Face): <https://huggingface.co/MHkhan50/plantdoc-efficientnet-b0-selective-advice>
+- Demo (Hugging Face Space): <https://huggingface.co/spaces/MHkhan50/leaf-check>
+
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. PlantDoc keeps its own licence (CC BY 4.0).
 
