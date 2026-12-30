@@ -17,27 +17,68 @@ HEALTHY = {"Apple leaf", "Bell_pepper leaf", "Blueberry leaf", "Cherry leaf", "P
 
 
 ARCHIVE = "https://github.com/pratikkayal/PlantDoc-Dataset/archive/refs/heads/master.zip"
+TREE = "https://api.github.com/repos/pratikkayal/PlantDoc-Dataset/git/trees/master?recursive=1"
+RAW = "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/"
+IMAGE = (".jpg", ".jpeg", ".png")
 
 
-def fetch(root: str = "data") -> Path:
-    """The authors' repository as a zip archive, downloaded with resume (a git clone of 1.9 GB cannot resume after a
-    dropped connection)."""
-    p = Path(root) / "PlantDoc-Dataset"
-    if (p / "train").is_dir() and (p / "test").is_dir():
-        return p
-    import shutil
-    import zipfile
+def _listing(read=None) -> List[Dict]:
+    """Every train/test photo of the repository with its size, from one GitHub API call."""
+    import json
+    import urllib.request
+
+    if read is None:
+        def read(u):
+            r = urllib.request.Request(u, headers={"User-Agent": "farmadvice/0.2", "Accept": "application/vnd.github+json"})
+            return urllib.request.urlopen(r, timeout=60).read()
+    tree = json.loads(read(TREE))
+    return [{"path": t["path"], "size": t["size"]} for t in tree["tree"]
+            if t["type"] == "blob" and t["path"].split("/")[0] in ("train", "test") and t["path"].lower().endswith(IMAGE)]
+
+
+def _missing(files: List[Dict], p: Path) -> List[Dict]:
+    return [f for f in files if not ((p / f["path"]).is_file() and (p / f["path"]).stat().st_size == f["size"])]
+
+
+def fetch(root: str = "data", get=None, listing=None, workers: int = 6) -> Path:
+    """The authors' photos, one file at a time. GitHub's zip archive cannot resume (it answers a range request with the
+    whole file), so a dropped connection used to start a 600+ MB download again; here only the missing photos are
+    fetched, and running it again continues where it stopped."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.parse import quote
 
     from .pkcrops import _get
 
-    p.parent.mkdir(parents=True, exist_ok=True)
-    z = _get(ARCHIVE, Path(root) / "plantdoc.zip")
-    with zipfile.ZipFile(z) as f:
-        f.extractall(root)
-    if p.exists():
-        shutil.rmtree(p)
-    (Path(root) / "PlantDoc-Dataset-master").rename(p)
-    z.unlink()
+    p = Path(root) / "PlantDoc-Dataset"
+    get = get or (lambda url, dest: _get(url, dest, tries=8))
+    files = listing() if listing else _listing()
+    for rnd in range(5):
+        todo = _missing(files, p)
+        if not todo:
+            break
+        print(f"PlantDoc: {len(files) - len(todo)}/{len(files)} photos present, fetching {len(todo)}", flush=True)
+
+        def one(f):
+            dest = p / f["path"]
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            part = dest.with_name(dest.name + ".part")
+            part.unlink(missing_ok=True)
+            try:
+                get(RAW + quote(f["path"]), part)
+                if part.stat().st_size == f["size"]:
+                    part.rename(dest)
+            except Exception:
+                part.unlink(missing_ok=True)
+
+        with ThreadPoolExecutor(workers) as ex:
+            list(ex.map(one, todo))
+        if rnd:
+            time.sleep(10)
+    left = _missing(files, p)
+    if left:
+        raise RuntimeError(f"PlantDoc: {len(left)} photos could not be downloaded; run the same command again")
+    print(f"PlantDoc: all {len(files)} photos present", flush=True)
     return p
 
 
