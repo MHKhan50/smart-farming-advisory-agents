@@ -13,6 +13,30 @@ photos are harder: mixed backgrounds, several leaves, poor light. This project u
 **selective advice**: the system answers only when it is confident and refers the rest. It reports advice at three
 levels (crop, healthy vs diseased, exact disease) and the costly error, **a diseased leaf called healthy**.
 
+## Farm planning around the leaf check
+
+`farmadvice.farm` adds the work around a diagnosis; the study and its results are unchanged.
+
+```bash
+python -m farmadvice.farm_cli plan --lat 29.4 --lon 72.6 --crop wheat --sown 2026-11-10 --lang ur
+python -m farmadvice.farm_cli fertiliser --n 46 --p 46 --k 25 --acres 12   # kg nutrient per acre from your soil lab
+python -m farmadvice.farm_cli ushr --kg 24000 --irrigation tubewell
+python -m farmadvice.farm_cli prices mandi.csv        # date, price per 40 kg
+python -m farmadvice.farm_cli reports reports.csv     # district, disease, date: what is spreading
+python -m farmadvice.advisor leaf.jpg --lang ur       # the leaf check, now also in Urdu script
+```
+
+| Part | What it does |
+|---|---|
+| Weather | Open-Meteo forecast (free, no key): spray windows (daylight, no rain for 6 hours, wind under 15 km/h, 10–30 °C) and frost, heat and heavy-rain alerts with what to do |
+| Calendar | sowing and harvest months for irrigated Punjab crops (general guidance; the Agriculture Department's advice comes first) |
+| Irrigation | irrigation dates by crop stage for wheat, cotton and maize, with a note to skip after heavy rain |
+| Fertiliser | bags of DAP, urea and SOP (or others) from a recommendation in kg of N, P2O5 and K2O per acre |
+| Prices | the last four weeks' change and the month prices are usually highest, from mandi rates you record |
+| Ushr | a tenth for rain-fed land, half a tenth for tube-well or paid water; the Hanafi difference on a minimum amount is an option, and an 'alim decides each case |
+| Reports | farmer reports per district and disease, with what is rising against the two weeks before |
+| Language | farm reports in English, Roman Urdu and Urdu; leaf-check messages in Urdu script too |
+
 ## Easy start (no terminal needed)
 
 1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.

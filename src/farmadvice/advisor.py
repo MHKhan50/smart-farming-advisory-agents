@@ -48,6 +48,17 @@ TEXT = {
 }
 
 
+# Urdu script messages; the advice cards themselves are in English and Roman Urdu
+TEXT_EXTRA = {
+    "ur": {"sure": "غالباً: {n}", "probably": "شاید: {n} (ماہرِ زراعت سے تصدیق کروا لیں)",
+           "unsure": "پکا نہیں کہہ سکتے۔ تصویر سے بیماری کا نام بتانا ممکن نہیں؛ پودا کسی ماہرِ زراعت کو دکھائیں۔",
+           "healthy_p": "پتے کے بیمار ہونے کا امکان: {p}%", "steps": "کیا کریں", "urgent": "فوراً",
+           "tip": "بہتر جواب کے لیے: ایک پتا، دن کی روشنی میں، پوری تصویر میں، دھبے اور صحت مند حصہ دونوں نظر آئیں۔",
+           "scope": "یہ ماڈل 13 فصلیں پہچانتا ہے (ٹماٹر، آلو، مکئی، مرچ، سیب، انگور وغیرہ)۔ گندم، کپاس یا چاول پر تربیت نہیں ہوئی۔",
+           "scope2": "یہ ماڈل گندم، کپاس، چاول اور 13 اور فصلیں (ٹماٹر، آلو، مکئی، مرچ، سیب، انگور وغیرہ) پہچانتا ہے۔"},
+}
+
+
 def load(cache: str = None):
     """Downloads the ONNX ensemble and meta.js from the Space once (about 50 MB), then works offline."""
     import onnxruntime as ort
@@ -91,25 +102,26 @@ def decide(probs: Sequence[float], meta: Dict) -> Dict:
 
 
 def message(d: Dict, lang: str = "en") -> str:
-    t = TEXT[lang]
+    t = TEXT[lang] if lang in TEXT else TEXT_EXTRA[lang]
+    cl = lang if lang in ("en", "ur-roman") else "ur-roman"  # advice cards are in English and Roman Urdu
     lines: List[str] = []
     if d["urgent"]:
         lines.append(f"*{t['urgent']}*")
     if d["level"] == "unsure":
         lines.append(t["unsure"])
         if d["urgent"]:
-            lines.append(CARDS["Potato leaf late blight"]["steps"][lang][0] if not d.get("v2") else
+            lines.append(CARDS["Potato leaf late blight"]["steps"][cl][0] if not d.get("v2") else
                          {"en": "It may be a fast-spreading disease (late blight or wheat blast): show the plant to "
                                 "an agronomist today.",
                           "ur-roman": "Ye tezi se phailne wali bimari (late blight ya gandum ka blast) ho sakti hai: "
-                                      "aaj hi poda agronomist ko dikhayein."}[lang])
+                                      "aaj hi poda agronomist ko dikhayein."}[cl])
     else:
         card = CARDS[d["class"]]
-        lines.append(t[d["level"]].format(n=card["name"][lang]))
+        lines.append(t[d["level"]].format(n=card["name"][cl]))
         if card["kind"] != "healthy":
             lines.append(t["healthy_p"].format(p=round(d["p_diseased"] * 100)))
         lines.append(f"\n{t['steps']}:")
-        lines += [f"- {s}" for s in card["steps"][lang]]
+        lines += [f"- {s}" for s in card["steps"][cl]]
     lines += ["", t["tip"], t["scope2" if d.get("v2") else "scope"]]
     return "\n".join(lines)
 
@@ -119,7 +131,7 @@ def main(argv=None):
     ap.add_argument("photos", nargs="*", help="leaf photos (jpg/png)")
     ap.add_argument("--examples", action="store_true",
                     help="run the 3 test photos from the demo and check the result matches the exported model")
-    ap.add_argument("--lang", default="en", choices=list(TEXT))
+    ap.add_argument("--lang", default="en", choices=list(TEXT) + list(TEXT_EXTRA))
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     missing = [p for p in a.photos if not Path(p).is_file()]
