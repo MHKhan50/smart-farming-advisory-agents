@@ -19,3 +19,4 @@ testpaths = ["tests"]
 
 [project.scripts]
 farmadvice = "farmadvice.farm_cli:main"
+farmadvice-mcp = "farmadvice.mcp_server:main"
