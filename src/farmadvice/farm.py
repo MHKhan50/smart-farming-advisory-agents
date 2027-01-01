@@ -12,8 +12,9 @@ import json
 import math
 import urllib.parse
 import urllib.request
+from collections.abc import Sequence
 from datetime import date, timedelta
-from typing import Dict, List, Optional, Sequence
+from typing import Dict, List, Optional
 
 # --------------------------------------------------------------------------- weather
 
@@ -210,5 +211,16 @@ def nearest_hours(w: dict) -> int:
     return len(w.get("hourly", {}).get("time", []))
 
 
-__all__ = ["weather", "spray_windows", "alerts", "this_month", "irrigation_plan", "fertiliser_bags", "price_trend",
-           "ushr", "disease_reports", "report", "math"]
+__all__ = [
+    "alerts",
+    "disease_reports",
+    "fertiliser_bags",
+    "irrigation_plan",
+    "math",
+    "price_trend",
+    "report",
+    "spray_windows",
+    "this_month",
+    "ushr",
+    "weather",
+]

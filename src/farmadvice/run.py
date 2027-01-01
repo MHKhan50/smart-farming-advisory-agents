@@ -23,7 +23,7 @@ def boot_ci(x, n=2000, seed=0):
 
 
 def evaluate(oof, ytr, prob, yte, classes, name):
-    res = {"model": name, "n_test": int(len(yte)),
+    res = {"model": name, "n_test": len(yte),
            "acc_ci": boot_ci(prob.argmax(1) == yte),
            "selective": selective(prob, yte, classes, D.HEALTHY, D.crop), "policies": {}}
     for target in (0.7, 0.8, 0.9):

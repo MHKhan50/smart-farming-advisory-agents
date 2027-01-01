@@ -1,11 +1,9 @@
 """Build the browser demo: the three exported seeds averaged inside one ONNX graph, three example photos from the
 clean test set, and reference probabilities that the browser must reproduce."""
 import json
-import shutil
 import sys
 from pathlib import Path
 
-import numpy as np
 import timm
 import torch
 import torchvision.transforms as T
@@ -13,7 +11,7 @@ from PIL import Image
 from safetensors.torch import load_file
 
 sys.path.insert(0, "src")
-from farmadvice import data as D  # noqa: E402
+from farmadvice import data as D
 
 MODEL, OUT = Path("hf_model"), Path("demo")
 cfg = json.loads((MODEL / "config.json").read_text()); classes = cfg["classes"]

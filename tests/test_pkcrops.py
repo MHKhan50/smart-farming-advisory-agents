@@ -1,7 +1,8 @@
 import numpy as np
 from PIL import Image
 
-from farmadvice import advisor, pkcrops as P
+from farmadvice import advisor
+from farmadvice import pkcrops as P
 
 
 def _img(path, seed):

@@ -4,7 +4,8 @@ agronomist. Evaluated at three levels of advice: crop, healthy vs diseased, and 
 Missed disease: a diseased leaf answered as healthy. This is the costly error for a farmer (no treatment)."""
 from __future__ import annotations
 
-from typing import Dict, List, Sequence
+from collections.abc import Sequence
+from typing import Dict
 
 import numpy as np
 

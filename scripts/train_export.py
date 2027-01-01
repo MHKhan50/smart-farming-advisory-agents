@@ -7,8 +7,8 @@ import time
 from pathlib import Path
 
 import numpy as np
-import torch
 import timm
+import torch
 import torchvision.transforms as T
 from PIL import Image
 from safetensors.torch import save_file
@@ -16,8 +16,8 @@ from sklearn.model_selection import train_test_split
 from torch.utils.data import DataLoader, Dataset
 
 sys.path.insert(0, "src")
-from farmadvice import data as D            # noqa: E402
-from farmadvice.run import evaluate          # noqa: E402
+from farmadvice import data as D
+from farmadvice.run import evaluate
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "hf_model")
 dev = "mps" if torch.backends.mps.is_available() else "cpu"

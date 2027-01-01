@@ -1,7 +1,6 @@
 import json
 
 import numpy as np
-import pytest
 
 from farmadvice.advisor import CARDS, TEXT, decide, message, preprocess
 from farmadvice.data import HEALTHY

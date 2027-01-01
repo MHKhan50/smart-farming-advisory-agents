@@ -32,8 +32,9 @@ from sklearn.model_selection import train_test_split
 from torch.utils.data import DataLoader, Dataset
 
 sys.path.insert(0, "src")
-from farmadvice import data as D, pkcrops as P          # noqa: E402
-from farmadvice.run import evaluate                      # noqa: E402
+from farmadvice import data as D
+from farmadvice import pkcrops as P
+from farmadvice.run import evaluate
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "leaf_v2")
 EPOCHS = int(sys.argv[2]) if len(sys.argv) > 2 else 15

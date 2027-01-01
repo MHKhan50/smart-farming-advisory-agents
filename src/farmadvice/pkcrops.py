@@ -53,7 +53,7 @@ CLASSES: List[Tuple[str, str, str]] = [
 ]
 HEALTHY = {"Wheat leaf", "Cotton leaf", "Rice leaf"}
 IMAGE = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
-AUG = re.compile(r"augment|balanced|^aug$|^aug[_ -]", re.I)
+AUG = re.compile(r"augment|balanced|^aug$|^aug[_ -]", re.IGNORECASE)
 
 
 def skipped(rel: str) -> bool:
@@ -102,10 +102,10 @@ def _from_csv(root: Path, crop: str) -> Tuple[List[Dict], set]:
     for table in root.rglob("*.csv"):
         with open(table, newline="", encoding="utf-8", errors="replace") as fh:
             for row in csv.DictReader(fh):
-                name = next((v for k, v in row.items() if k and re.search(r"file|image|name|path", k, re.I)
+                name = next((v for k, v in row.items() if k and re.search(r"file|image|name|path", k, re.IGNORECASE)
                              and v and Path(v).name in files), None)
                 text = next((v for k, v in row.items() if k and re.search(r"label|class|disease|category", k,
-                                                                           re.I) and v), None)
+                                                                           re.IGNORECASE) and v), None)
                 if not name or not text:
                     continue
                 lab = label_text(crop, text)
@@ -213,7 +213,7 @@ def download(crop: str, dest: Path) -> Path:
             url = (f.get("content_details") or {}).get("download_url")
             if url:
                 archives.append(_get(url, root / f["filename"]))
-    for a in list(archives):
+    for a in archives:
         if zipfile.is_zipfile(a):
             with zipfile.ZipFile(a) as z:
                 z.extractall(root / a.stem)
