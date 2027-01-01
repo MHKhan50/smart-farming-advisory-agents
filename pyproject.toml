@@ -16,3 +16,6 @@ farmadvice = ["advice_cards.json"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[project.scripts]
+farmadvice = "farmadvice.farm_cli:main"

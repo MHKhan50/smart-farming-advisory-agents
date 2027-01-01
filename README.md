@@ -208,6 +208,15 @@ dataset and were not re-checked by an agronomist; the advice levels are fixed, n
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. PlantDoc keeps its own licence (CC BY 4.0).
 
+### Command line
+
+```bash
+pip install -e .
+farmadvice --help
+```
+
+`farmadvice` is installed as a command; the page (`app.py` or `start.command`) works as before.
+
 ## Authors
 
 **Muzammal Hussain**
